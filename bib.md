@@ -25,6 +25,8 @@ All citations on this page are listed here. For a BibTex file with all of these 
 
 **[Edm65]** Jack Edmonds. *Paths, Trees, and Flowers*. Canadian Journal of Mathematics 17 (1965), pp. 449–467. [DOI:10.4153/CJM-1965-045-4](https://doi.org/10.4153/CJM-1965-045-4). <a id="Edm65"></a>
 
+**[Gal26]** Alin Galatan. *Beyond 5/7 for the quantum XY Hamiltonian: a 0.745 approximation with a Lean-verified guarantee*. Zenodo preprint, v2, Dec. 2026. [DOI:10.5281/zenodo.25395811](https://doi.org/10.5281/zenodo.25395811). [Lean proof](https://github.com/agalatan/grothendieck-lean/tree/2decf449377343afd36c916ceda629c9c2805a48/quantum-xy). <a id="Gal26"></a>
+
 **[GP19]** Sevag Gharibian and Ojas Parekh. *Almost Optimal Classical Approximation Algorithms for a Quantum Generalization of Max-Cut*. LIPIcs APPROX/RANDOM 2019, Vol. 145 (2019), 31:1–31:17. [arXiv:1909.08846](https://arxiv.org/pdf/1909.08846) [quant-ph]. <a id="GP19"></a>
 
 **[GSS25]** Sander Gribling, Lennart Sinjorgo, and Renata Sotirov. *Improved Approximation Ratios for the Quantum Max-Cut Problem on General, Triangle-Free and Bipartite Graphs*. Apr. 2025. [arXiv:2504.11120](https://arxiv.org/pdf/2504.11120) [quant-ph]. <a id="GSS25"></a>

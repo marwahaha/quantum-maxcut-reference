@@ -22,20 +22,23 @@ $$
 
 ## Algorithms 
 
-We present all known approximation algorithms for EPR. We concisely summarize techniques with the following notation and link to the appropriate [Techniques]({{site.baseurl}}/techniques).
+The table summarizes approximation algorithms for XY and the [techniques]({{site.baseurl}}/techniques) used to analyze them.
 
 * ( $$u$$ \| $$\ell$$ ) denotes an upper bound $$u$$ and a corresponding lower bound $$\ell$$. 
 
 | Reference   | Value      | Techniques                                     |
 |-------------|------------|-------------------------------------------|
 | [[GP19]]({{site.baseurl}}/bib#GP19)    | $$0.649$$     | (Level-1 SoS \| GP rounding)      |
-| [[APS25]]({{site.baseurl}}/bib#ALMPS25), [[BBKL26]]({{site.baseurl}}/bib#BBKL26)    | $$0.674$$       | (Cut Bound, Match Bound \| Cut State, Match State)   |
+| [[APS25]]({{site.baseurl}}/bib#APS25), [[BBKL26]]({{site.baseurl}}/bib#BBKL26)    | $$0.674$$       | (Cut Bound, Match Bound \| Cut State, Match State)   |
+| [[Gal26]]({{site.baseurl}}/bib#Gal26) | $$0.745$$ | (Vector SDP, Match Bound, Star Variance \| Match State, Adaptive Partial Match State) |
+
+The guarantee in [[Gal26]]({{site.baseurl}}/bib#Gal26) holds in expectation. The algorithm fixes two maximum-weight matchings before rounding. In the partially entangled branch, each matched pair chooses among three states after the random projection. All three have the same planar polarizations at both endpoints, so the choice changes only the energy of the matched edge.
 
 
 ## Normalizations and conventions
 
 ### Normalization 
-We defined the XY Hamiltonian based on the original definition by [[GP19]]({{site.baseurl}}/bib#GP19) with an overall normalization factor of $$1/2$$. This was originally chosen to match the energy of computational basis states between QMC, XY, and MaxCut. We are unaware of any other conventions currently used in the literature.
+We defined the XY Hamiltonian based on the original definition by [[GP19]]({{site.baseurl}}/bib#GP19) with an overall normalization factor of $$1/2$$. This was originally chosen to match the energy of computational basis states between QMC, XY, and MaxCut. The Hamiltonian in [[Gal26]]({{site.baseurl}}/bib#Gal26) is twice the one defined here, which leaves the approximation ratio unchanged.
 
 ### Physics conventions
 In statistical mechanics, XY is known as the *antiferromagnetic XY model*, and the problem is presented as:
